@@ -1,0 +1,41 @@
+{
+    "gmail": {
+        "credentials_path": "credentials.json",
+        "token_path": "data/gmail_token.json",
+        "max_results": 50
+    },
+    "qq": [
+        {
+            "email": "first_qq@qq.com",
+            "auth_code": "first_qq_auth_code_here",
+            "max_results": 30
+        },
+        {
+            "email": "second_qq@qq.com",
+            "auth_code": "second_qq_auth_code_here",
+            "max_results": 30
+        }
+    ],
+    "notification_email": "xxx@xxx.com",
+    "hours_back": 24,
+    "update_memory": true,
+    "save_history": true,
+
+    "_filters_doc": "Pre-AI filter layer. Each rule needs at least one of: from_contains, from_domain, subject_contains, subject_regex. Within a field, lists are OR'd. Between fields, 'match' controls AND/OR ('any' = default, 'all' = stricter).",
+    "filters": [
+        {
+            "name": "OnlyFans",
+            "from_contains": ["onlyfans.com", "onlyfans"]
+        },
+        {
+            "name": "Twitter/X",
+            "from_contains": ["@twitter.com", "@x.com", "info@twitter", "info@x.com"],
+            "from_domain": ["twitter.com", "x.com"]
+        },
+        {
+            "name": "Kaggle",
+            "from_contains": ["kaggle.com", "noreply@kaggle"],
+            "from_domain": ["kaggle.com"]
+        }
+    ]
+}
